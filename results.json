@@ -1,0 +1,45 @@
+{
+    "total_rows": 30777,
+    "valid_rows": 18463,
+    "discarded_rows": 12314,
+    "stats_num1": {
+        "sum": 1346659.0,
+        "mean": 72.93825488815469,
+        "std": 9.807621470507858,
+        "median": 74.0,
+        "min": 50.0,
+        "max": 98.0
+    },
+    "stats_num2": {
+        "sum": 131487.9000000007,
+        "mean": 7.121697448951996,
+        "std": 0.9362218182469264,
+        "median": 7.2,
+        "min": 5.0,
+        "max": 9.8
+    },
+    "L": 20,
+    "PAD_CHAR": "_",
+    "examples": [
+        {
+            "original": "Sniper Elite VR",
+            "transformed": "SNIPER ELITE VR_____"
+        },
+        {
+            "original": "Boomerang X",
+            "transformed": "BOOMERANG X_________"
+        },
+        {
+            "original": "Boomerang X",
+            "transformed": "BOOMERANG X_________"
+        },
+        {
+            "original": "Alex Kidd in Miracle World DX",
+            "transformed": "ALEX KIDD IN MIRACLE"
+        },
+        {
+            "original": "Alex Kidd in Miracle World DX",
+            "transformed": "ALEX KIDD IN MIRACLE"
+        }
+    ]
+}
