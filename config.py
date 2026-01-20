@@ -1,6 +1,4 @@
-# Configuración del proyecto
-
-DATASET_PATH = "metacritic_18.07.2021_csv.csv"   # <-- cambia esto
+DATASET_PATH = "metacritic_18.07.2021.csv"  
 NUM1_COL = "metascore"
 NUM2_COL = "userscore"
 TEXT_COL = "titles"

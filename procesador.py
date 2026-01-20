@@ -6,7 +6,6 @@ def process_dataset(rows, num1_col, num2_col, text_col, L, PAD_CHAR):
 
     total_rows = len(rows)
 
-    # FILTER con lambda
     valid_rows = list(filter(
         lambda r: is_valid_row(r, num1_col, num2_col, text_col),
         rows
@@ -14,13 +13,11 @@ def process_dataset(rows, num1_col, num2_col, text_col, L, PAD_CHAR):
 
     discarded = total_rows - len(valid_rows)
 
-    # MAP para extraer columnas
     nums1 = list(map(lambda r: float(r[num1_col]), valid_rows))
     nums2 = list(map(lambda r: float(r[num2_col]), valid_rows))
 
     texts_original = list(map(lambda r: r[text_col], valid_rows))
 
-    # MAP para transformar textos
     texts_transformed = list(map(
         lambda t: transformText(t, L, PAD_CHAR),
         texts_original
@@ -29,7 +26,6 @@ def process_dataset(rows, num1_col, num2_col, text_col, L, PAD_CHAR):
     stats1 = computeStats(nums1)
     stats2 = computeStats(nums2)
 
-    # Tomamos 3 ejemplos
     examples = list(zip(texts_original, texts_transformed))[:5]
 
     return {
